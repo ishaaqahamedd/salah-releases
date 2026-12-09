@@ -4,7 +4,7 @@
 
 <p align="center">
 A gentle Salah (prayer) reminder that lives on your desktop.<br>
-Free for Windows, Mac &amp; Linux · prayer times calculated on your computer · works offline · no ads.
+Free for Windows, Mac &amp; Linux · prayer times calculated on your computer · no ads.
 </p>
 
 <p align="center">
@@ -29,9 +29,10 @@ for people who spend the day at a computer: at work or while studying.
 - **Accurate prayer times for your city:** calculated on your computer from your city's
   coordinates. 12 calculation methods (MWL, ISNA, Umm al-Qura, Karachi, Egypt and more),
   Shafi'i or Hanafi Asr, high-latitude rules and per-prayer adjustments.
-- **Works offline:** 34,000+ cities built in. No internet needed after installing, and nothing
-  about you leaves your computer.
-- **Free, no ads, no account needed.**
+- **Works offline once you've signed in:** 34,000+ cities built in, and all prayer times are
+  calculated on your computer.
+- **Free, no ads.** You sign in once with Google; your settings and prayer log sync between
+  your computers.
 - **Quiet updates:** they install at a calm moment, never while a reminder is on screen.
 
 More on each platform:
@@ -63,15 +64,21 @@ The installers are not code-signed yet, so your computer warns you once:
   AppImage: right-click → Properties → **Allow executing as program**, then double-click
   (recent Ubuntu may first need `sudo apt install libfuse2`, or `libfuse2t64` on 24.04).
 
-Then pick your city on the welcome screen. That's it.
+Then sign in with Google and pick your city. That's it.
 
 ## FAQ
 
 **Is Towardsalah free?**
-Yes. No ads, no subscription, and you don't need an account.
+Yes. No ads and no subscription.
+
+**Do I need an account?**
+Yes, a Google sign-in. It keeps your calculation method, adjustments, alerts, prayer log and city,
+and syncs them between your computers. Only you can see them, and you can delete them in
+Settings → Account. Reminders are paused until you sign in.
 
 **Does it need the internet?**
-No. Prayer times are calculated on your computer, and 34,000+ cities are built in.
+Only to sign in and sync. Prayer times are calculated on your computer from 34,000+ built-in
+cities, so once you're signed in, reminders keep working offline.
 
 **Which calculation method does it use?**
 You choose: 12 methods, including MWL, ISNA, Umm al-Qura, Karachi and Egypt, with Shafi'i or
@@ -90,8 +97,8 @@ Found a problem or have an idea? **[Send feedback](../../issues/new?template=tes
 
 ---
 
-This repository only hosts the installers and feedback. Signing in is optional; if you do, your
-settings and prayer log are stored so they can sync between your computers, only you can see them,
-and you can delete them at any time from Settings → Account.
+This repository only hosts the installers and feedback. The app asks you to sign in with Google;
+your settings, prayer log and chosen city are stored so they sync between your computers. Only you
+can see them, and you can delete them at any time from Settings → Account.
 
 Made by [Ishaaq Ahamed](https://ishaaq.me) · Website: **[towardsalah.ishaaq.me](https://towardsalah.ishaaq.me/)**
